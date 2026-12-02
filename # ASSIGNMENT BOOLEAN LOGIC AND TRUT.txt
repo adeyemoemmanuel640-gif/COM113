@@ -1,0 +1,92 @@
+# ASSIGNMENT: BOOLEAN LOGIC AND TRUTH TABLE FOR AN AUTOMATED FARM IRRIGATION SYSTEM
+
+**Name:** Adeyemo Emmanuel Adesunbo  
+**Student ID:** ACT26002
+
+## TASK 1: COMPLETE TRUTH TABLE
+
+The irrigation system uses three sensors to determine when the water pump should turn ON or OFF.
+
+The sensors are:
+
+- **S (Soil Sensor):** 1 = Dry, 0 = Wet.
+- **T (Tank Sensor):** 1 = Full, 0 = Empty.
+- **R (Rain Sensor):** 1 = Raining, 0 = Not Raining.
+
+Since there are three input variables, the total number of possible combinations is:
+
+2³ = 8 combinations.
+
+I used the farmers' rule to determine the output for each combination. The pump turns ON when the soil is dry AND the tank is full, OR when neither the tank is full nor is it raining.
+
+**Complete Truth Table:**
+
+| S | T | R | Pump Output |
+|---|---|---|---|
+| 0 | 0 | 0 | 1 (ON) |
+| 0 | 0 | 1 | 0 (OFF) |
+| 0 | 1 | 0 | 0 (OFF) |
+| 0 | 1 | 1 | 0 (OFF) |
+| 1 | 0 | 0 | 1 (ON) |
+| 1 | 0 | 1 | 0 (OFF) |
+| 1 | 1 | 0 | 1 (ON) |
+| 1 | 1 | 1 | 1 (ON) |
+
+**Explanation:**
+
+I obtained the output by checking the two conditions given by the farmers. If either of the conditions is TRUE, the pump turns ON (1). Otherwise, the pump remains OFF (0).
+
+## TASK 2: ENGLISH TO BOOLEAN STATEMENT
+
+The farmers' rule states:
+
+"The pump turns ON if the (Soil is Dry AND Tank is Full), OR if (Neither Tank is Full NOR is it Raining)."
+
+To convert this statement into Boolean algebra, I used the following operations:
+
+- AND = Multiplication (·)
+- OR = Addition (+)
+- NOR = NOT OR (complement of OR).
+
+**Step-by-step conversion:**
+
+1. Soil is Dry = S
+2. Tank is Full = T
+3. It is Raining = R
+4. Soil is Dry AND Tank is Full = S · T
+5. Neither Tank is Full NOR is it Raining = (T + R)'
+
+Combining both conditions gives the complete Boolean expression:
+
+**F = ST + (T + R)'**
+
+Where F represents the pump output.
+
+This means the pump will turn ON if either the first condition or the second condition is satisfied.
+
+## TASK 3: TEST A REAL-LIFE SCENARIO
+
+The given situation is:
+
+- Soil is Wet: S = 0
+- Tank is Empty: T = 0
+- Not Raining: R = 0
+
+Using the Boolean expression:
+
+F = ST + (T + R)'
+
+Substituting the given values:
+
+F = (0 × 0) + (0 + 0)'
+
+F = 0 + (0)'
+
+F = 0 + 1
+
+**F = 1 (ON)**
+
+**Explanation:**
+
+The pump turns ON because the tank is empty and it is not raining, making the NOR condition TRUE, even though the soil is wet.
+

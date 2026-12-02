@@ -1,0 +1,44 @@
+SECTION 4: FLIP-FLOP LATCH & STATE TRANSITION
+DIAGRAMS
+
+4.1 SR Flip-Flop (Set–Reset)
+An SR Flip-Flop is a sequential logic circuit that stores one binary bit. It has two inputs: Set (S) and Reset (R), and
+outputs Q and its complement Qn.
+S R Q(next) Operation
+0 0 Previous Q Hold
+0 1 0 Reset
+1 0 1 Set
+1 1 Invalid Forbidden state for basic active-high NOR latch
+
+4.2 D Flip-Flop
+A D Flip-Flop stores the value of its D input at the active clock edge. When no active clock edge occurs, it keeps
+the previously stored value.
+Clock D Q(next)
+Rising edge 0 0
+Rising edge 1 1
+No active edge X Previous Q
+D Flip-Flop State Transition Diagram
+Q = 0 Q = 1
+D = 1
+D = 0
+Hold when D=0 Hold when D=1
+State 0 remains 0 when D=0 and changes to 1 when D=1. State 1 remains 1 when D=1 and changes to 0 when D=0.
+
+4.3 JK Flip-Flop
+A JK Flip-Flop has two control inputs J and K. It supports hold, reset, set, and toggle operations.
+J K Operation Q(next)
+0 0 Hold Q
+0 1 Reset 0
+1 0 Set 1
+1 1 Toggle Qn
+
+4.4 JK Toggle State Transition Diagram (J = 1, K = 1)
+State 0 State 1
+Clock pulse
+Clock pulse
+J=K=1 J=K=1
+When J and K are both 1, each active clock edge toggles the output. State 0 changes to State 1, and State 1 changes back to State 0.
+Transition Table
+Present state Q Clock event Next state Q(next)
+0 Active clock edge 1
+1 Active clock edge 0

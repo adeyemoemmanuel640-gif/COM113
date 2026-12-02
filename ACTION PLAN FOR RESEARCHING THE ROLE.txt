@@ -1,0 +1,30 @@
+ACTION PLAN FOR RESEARCHING: THE ROLE OF DIGITAL FORENSICS IN COMBATING CYBERCRIME IN NIGERIA
+
+Introduction
+
+To complete my research on the role of digital forensics in combating cybercrime in Nigeria, I will adopt a systematic research workflow using both physical and digital library resources. Since I have only two hours before the ACTECH library closes, I will manage my time effectively to locate credible academic materials, gather relevant information, and understand important concepts using the SQ3R reading method.
+
+1. Navigating the Physical Library (30 Minutes)
+
+First, I will visit the library's Computer Science section and use the Online Public Access Catalogue (OPAC) to search for textbooks related to digital forensics, cybercrime, computer security, and cybersecurity. I will enter relevant keywords into the OPAC search box and examine the available titles, authors, publication dates, and call numbers.
+
+After identifying suitable textbooks, I will use the Dewey Decimal Classification (DDC) system to locate them on the shelves. Since Computer Science materials fall under the 000 class, I will check the appropriate subdivisions, particularly 004 (Computer Science and Data Processing) and 005 (Computer Programming and Software). I will select a recent and relevant textbook and record its bibliographic details for referencing.
+
+2. Utilizing Digital Resources (30 Minutes)
+
+Next, I will access African Journals Online (AJOL), an open-access platform that provides scholarly journals, particularly those published in Africa. I will search for peer-reviewed articles using keywords such as "digital forensics in Nigeria," "cybercrime investigation in West Africa," and "cybersecurity in Nigeria."
+
+I will prioritize relevant articles discussing digital evidence collection, cybercrime investigation, forensic tools, and challenges facing law enforcement agencies in Nigeria. I will save useful articles and record their authors, titles, publication dates, and journal names for proper referencing.
+
+3. Intensive Reading Using the SQ3R Method (50 Minutes)
+
+I will apply the SQ3R method to study the 15-page textbook chapter systematically:
+
+Survey (5 minutes): Quickly scan the chapter's title, headings, subheadings, introduction, conclusion, diagrams, and summaries to understand its structure.
+Question (5 minutes): Develop questions such as: What is digital forensics? How does it help investigate cybercrime? What challenges affect its application in Nigeria?
+Read (20 minutes): Read the chapter carefully, focusing on information that answers my questions. I will underline key points and note important examples.
+Recite (10 minutes): Close the textbook and explain the main ideas in my own words. I will write brief summaries to test my understanding and identify areas needing clarification.
+Review (10 minutes): Revisit my notes, check important concepts, and revise the chapter's major arguments to improve retention.
+4. Conclusion and Time Management (10 Minutes)
+
+Finally, I will organize my notes, verify bibliographic information, and ensure that all useful sources are properly documented. By following this two-hour research plan, I will gather reliable academic information and develop a clear understanding of how digital forensics helps combat cybercrime in Nigeria.

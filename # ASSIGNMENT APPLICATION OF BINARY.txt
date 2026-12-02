@@ -1,0 +1,87 @@
+# ASSIGNMENT: APPLICATION OF BINARY CODES IN A DIGITAL SECURITY SYSTEM
+
+**Scenario:** Installation of a Digital Security Keypad and Number Display for a Community Health Clinic in Oyo State.
+
+## TASK 1: ENCODE THE DOOR RELEASE PIN (BCD ENCODING)
+
+The pharmacy door uses a four-digit security PIN, which is **5820**. My task is to convert each decimal digit into its Binary-Coded Decimal (BCD) equivalent.
+
+BCD represents each decimal digit using four binary bits. I converted each digit separately as shown below.
+
+**Step-by-step conversion:**
+
+- 5 in decimal = 0101 in binary.
+- 8 in decimal = 1000 in binary.
+- 2 in decimal = 0010 in binary.
+- 0 in decimal = 0000 in binary.
+
+After converting each digit, I joined the four groups together to obtain the complete 16-bit BCD code.
+
+**Final Answer:**
+
+5 = 0101  
+8 = 1000  
+2 = 0010  
+0 = 0000  
+
+Therefore, the 16-bit BCD code for PIN 5820 is:
+
+**0101 1000 0010 0000**
+
+## TASK 2: MAP THE DISPLAY SCREEN (SEVEN-SEGMENT CODE)
+
+A seven-segment display is an electronic display that uses seven LED segments labelled a, b, c, d, e, f and g to form numbers.
+
+For this task, I need to identify the segments that should be ON or OFF to display the number **5**.
+
+To display number 5, segments a, c, d, f and g must be ON, while segments b and e must remain OFF.
+
+**Seven-segment table for number 5:**
+
+| Segment | Condition | Value |
+|---|---|---|
+| a | ON | 1 |
+| b | OFF | 0 |
+| c | ON | 1 |
+| d | ON | 1 |
+| e | OFF | 0 |
+| f | ON | 1 |
+| g | ON | 1 |
+
+**Final Answer:**
+
+Reading the values from segment a to segment g gives:
+
+**1011011**
+
+This means that five segments will light up while two segments will remain off to form the number 5.
+
+## TASK 3: PREVENT SENSOR GLITCHES (GRAY CODE CONVERSION)
+
+The door handle contains a rotating position sensor that uses Gray Code to reduce electrical errors when detecting changes in position.
+
+The given standard binary representation of position 3 is **0011**.
+
+To convert binary to Gray Code, I followed these steps:
+
+1. The first Gray Code bit is the same as the first binary bit: 0.
+2. I added the first two binary bits using XOR: 0 XOR 0 = 0.
+3. I added the second and third binary bits using XOR: 0 XOR 1 = 1.
+4. I added the third and fourth binary bits using XOR: 1 XOR 1 = 0.
+
+Therefore:
+
+- Standard Binary = 0011
+- Gray Code = 0010
+
+**Final Answer: 0010**
+
+**Why Gray Code prevents glitches:**
+
+Gray Code helps prevent electrical glitches because only one bit changes at a time when moving from one position to the next, reducing the possibility of incorrect sensor readings.
+
+## CONCLUSION
+
+From the three tasks, I have been able to understand how different binary codes are used in a digital security system. BCD helps represent the security PIN, the seven-segment code helps display numbers on the screen, and Gray Code helps reduce errors in the rotating position sensor.
+
+These coding methods are important because they help digital systems operate accurately and reliably.
